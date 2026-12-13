@@ -132,6 +132,7 @@ export function sharedNavigationEntry(
     used = false,
     backInFlight = false
   let handingOff = false
+  let cancelPendingBack: (() => void) | undefined
   let timer: ReturnType<typeof setTimeout> | undefined,
     reload: ReturnType<typeof setTimeout> | undefined
   let finishOpen: ((result: SharedNavigationResult) => void) | undefined
@@ -238,7 +239,7 @@ export function sharedNavigationEntry(
           try {
             return options.returnTarget
               ? (await resolvedBack()).navigated
-              : await options.back(opts)
+              : await committedBack(opts)
           } finally {
             backInFlight = false
           }
@@ -278,6 +279,52 @@ export function sharedNavigationEntry(
     )
     if (scene) nativeBackSessions.get(back)?.setSharedScene(scene)
     if (!back.supported) unavailable('unsupported-platform')
+  }
+  function committedBack(opts: SharedNavigationRouteOptions): Promise<boolean> {
+    const departing = page
+    return new Promise((resolve, reject) => {
+      let ended = false,
+        accepted = false,
+        navigated = false
+      const cleanup = () => {
+        ended = true
+        clearTimeout(waitTimer)
+        frame.off('navigatedTo', arrived)
+        if (cancelPendingBack === abort) cancelPendingBack = undefined
+      }
+      const finish = (result: boolean) => {
+        if (ended) return
+        cleanup()
+        resolve(result)
+      }
+      const fail = (error: unknown) => {
+        if (ended) return
+        cleanup()
+        reject(error)
+      }
+      const arrived = () => {
+        if (frame.currentPage === departing) return
+        navigated = true
+        if (accepted) finish(true)
+      }
+      const abort = () => finish(false)
+      const waitTimer = setTimeout(abort, timeout)
+      cancelPendingBack = abort
+      // Core.goBack() queues native navigation. Its return value is not a drawn page.
+      frame.on('navigatedTo', arrived)
+      try {
+        Promise.resolve(options.back(opts)).then((result) => {
+          if (ended) return
+          if (result === false) finish(false)
+          else {
+            accepted = true
+            if (navigated) finish(true)
+          }
+        }, fail)
+      } catch (error) {
+        fail(error)
+      }
+    })
   }
   async function resolvedBack(handoff?: {
     velocity?: Readonly<{ x: number; y: number }>
@@ -571,6 +618,7 @@ export function sharedNavigationEntry(
     dispose() {
       if (state === 'disposed') return
       emit('disposed')
+      cancelPendingBack?.()
       queuedBack = false
       if (timer !== undefined) clearTimeout(timer)
       if (reload !== undefined) clearTimeout(reload)
