@@ -286,43 +286,34 @@ export function sharedNavigationEntry(
       let ended = false,
         accepted = false,
         navigated = false
-      const cleanup = () => {
+      const finish = (result?: boolean, error?: unknown) => {
+        if (ended) return
         ended = true
         clearTimeout(waitTimer)
-        frame.off('navigatedTo', arrived)
+        frame.off('navigatedTo', onNavigated)
         if (cancelPendingBack === abort) cancelPendingBack = undefined
+        if (result === undefined) reject(error)
+        else resolve(result)
       }
-      const finish = (result: boolean) => {
-        if (ended) return
-        cleanup()
-        resolve(result)
-      }
-      const fail = (error: unknown) => {
-        if (ended) return
-        cleanup()
-        reject(error)
-      }
-      const arrived = () => {
-        if (frame.currentPage === departing) return
-        navigated = true
-        if (accepted) finish(true)
+      const onNavigated = () => {
+        if (frame.currentPage !== departing && ((navigated = true), accepted))
+          finish(true)
       }
       const abort = () => finish(false)
       const waitTimer = setTimeout(abort, timeout)
       cancelPendingBack = abort
       // Core.goBack() queues native navigation. Its return value is not a drawn page.
-      frame.on('navigatedTo', arrived)
+      frame.on('navigatedTo', onNavigated)
       try {
-        Promise.resolve(options.back(opts)).then((result) => {
-          if (ended) return
-          if (result === false) finish(false)
-          else {
-            accepted = true
-            if (navigated) finish(true)
-          }
-        }, fail)
+        Promise.resolve(options.back(opts)).then(
+          (result) => {
+            if (result === false) finish(false)
+            else if (((accepted = true), navigated)) finish(true)
+          },
+          (error) => finish(undefined, error),
+        )
       } catch (error) {
-        fail(error)
+        finish(undefined, error)
       }
     })
   }
