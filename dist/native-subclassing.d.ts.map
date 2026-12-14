@@ -1,0 +1,1 @@
+{"version":3,"file":"native-subclassing.d.ts","sourceRoot":"","sources":["../src/native-subclassing.ts"],"names":[],"mappings":"AAAA;;;GAGG;AACH,MAAM,MAAM,iBAAiB,GAAG,OAAO,QAAQ,GAAG;IAChD,MAAM,CACJ,OAAO,EAAE,MAAM,EACf,OAAO,EAAE;QAAE,SAAS,EAAE,OAAO,EAAE,CAAC;QAAC,IAAI,EAAE,MAAM,CAAA;KAAE,GAC9C,OAAO,QAAQ,CAAA;CACnB,CAAA"}

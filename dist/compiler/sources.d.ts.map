@@ -1,0 +1,1 @@
+{"version":3,"file":"sources.d.ts","sourceRoot":"","sources":["../../src/compiler/sources.ts"],"names":[],"mappings":"AAEA,OAAO,KAAK,EAAE,UAAU,EAAE,MAAM,yBAAyB,CAAA;AAOzD,wBAAsB,aAAa,CAAC,IAAI,EAAE,MAAM,EAAE,MAAM,EAAE,MAAM,6CAM/D;AAQD,sFAAsF;AACtF,wBAAgB,WAAW,CAAC,OAAO,EAAE,SAAS,MAAM,EAAE,YAqBrD;AAED,gEAAgE;AAChE,wBAAsB,cAAc,CAAC,KAAK,EAAE,SAAS,MAAM,EAAE,yBA8B5D"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"image-effect.d.ts","sourceRoot":"","sources":["../../../src/web/features/image-effect.ts"],"names":[],"mappings":"AAAA,OAAO,EACL,KAAK,kBAAkB,EACvB,KAAK,qBAAqB,EAE3B,MAAM,oBAAoB,CAAA;AAC3B,OAAO,KAAK,EAAE,UAAU,EAAE,MAAM,eAAe,CAAA;AAG/C,wBAAgB,WAAW,CACzB,OAAO,EAAE,UAAU,EACnB,MAAM,EAAE,gBAAgB,EACxB,MAAM,EAAE,kBAAkB,EAC1B,OAAO,GAAE,qBAA0B,+CAIpC"}

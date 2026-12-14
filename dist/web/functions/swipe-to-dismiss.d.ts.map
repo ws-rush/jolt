@@ -1,0 +1,1 @@
+{"version":3,"file":"swipe-to-dismiss.d.ts","sourceRoot":"","sources":["../../../src/web/functions/swipe-to-dismiss.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,SAAS,EAAE,MAAM,eAAe,CAAA;AAE9C,OAAO,EAEL,KAAK,iBAAiB,EACtB,KAAK,wBAAwB,EAC9B,MAAM,qBAAqB,CAAA;AAE5B,uFAAuF;AACvF,wBAAgB,cAAc,CAC5B,MAAM,EAAE,SAAS,EACjB,GAAG,EAAE,WAAW,EAChB,OAAO,GAAE,wBAA6B,GACrC,iBAAiB,CAEnB"}

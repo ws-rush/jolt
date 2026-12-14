@@ -1,0 +1,51 @@
+import { existsSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+const here = (file) => fileURLToPath(new URL(file, import.meta.url));
+/**
+ * Resolves static motion during a webpack build. On the Web, `v-motion` and the React,
+ * Svelte, Solid and Angular bindings with literal values become CSS, which the app's own
+ * CSS rules load, and static `animate()` calls skip the core. With `platform: 'nativescript'`, presets and
+ * calls with static arguments are sampled now and registered when the app starts.
+ *
+ * ```js
+ * const { JoltWebpackPlugin } = require('@rafaelaugusto/jolt/webpack')
+ * config.plugin('jolt').use(JoltWebpackPlugin, [{ platform: 'nativescript' }])
+ * ```
+ */
+export class JoltWebpackPlugin {
+    options;
+    constructor(options = {}) {
+        this.options = options;
+    }
+    apply(compiler) {
+        const loader = here('./webpack-loader.js');
+        const { platform = 'web', ...options } = this.options;
+        if (platform === 'nativescript') {
+            const folders = (options.include ?? ['src', 'app'])
+                .map((folder) => resolve(compiler.context, folder))
+                .filter((folder) => existsSync(folder));
+            const request = `!!${loader}?${JSON.stringify({ tables: folders })}!${here('./curve-table-entry.js')}`;
+            const entry = compiler.options.entry;
+            if (typeof entry === 'function')
+                throw new TypeError('The Jolt plugin needs a static webpack entry.');
+            for (const description of Object.values(entry))
+                description.import = [request, ...(description.import ?? [])];
+            return;
+        }
+        if (options.templates !== false)
+            compiler.options.module.rules.push({
+                test: /\.(?:vue|svelte)$/,
+                exclude: /node_modules/,
+                enforce: 'pre',
+                use: [{ loader, options: { ...options, kind: 'component' } }],
+            });
+        compiler.options.module.rules.push({
+            test: /\.(?:[cm]?[jt]sx?)$/,
+            exclude: /node_modules/,
+            enforce: 'pre',
+            use: [{ loader, options: { ...options, kind: 'script' } }],
+        });
+    }
+}
+//# sourceMappingURL=webpack.js.map

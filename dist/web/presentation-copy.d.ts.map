@@ -1,0 +1,1 @@
+{"version":3,"file":"presentation-copy.d.ts","sourceRoot":"","sources":["../../src/web/presentation-copy.ts"],"names":[],"mappings":"AAEA,MAAM,WAAW,gBAAgB;IAC/B,OAAO,EAAE,WAAW,CAAA;IACpB,IAAI,EAAE,OAAO,CAAA;CACd;AACD,wBAAgB,SAAS,CAAC,OAAO,EAAE,WAAW,WAoB7C;AAqDD,wBAAgB,gBAAgB,CAC9B,OAAO,EAAE,WAAW,EACpB,MAAM,EAAE;IAAE,SAAS,EAAE,MAAM,CAAA;CAAE,EAC7B,UAAU,UAAQ,GACjB,gBAAgB,CAmDlB"}

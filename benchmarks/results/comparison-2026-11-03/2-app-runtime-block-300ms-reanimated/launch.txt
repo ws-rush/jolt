@@ -1,7 +1,0 @@
-Starting: Intent { cmp=com.joltcomparison/.MainActivity }
-Status: ok
-LaunchState: COLD
-Activity: com.joltcomparison/.MainActivity
-TotalTime: 132
-WaitTime: 138
-Complete

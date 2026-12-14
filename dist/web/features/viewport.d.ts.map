@@ -1,0 +1,1 @@
+{"version":3,"file":"viewport.d.ts","sourceRoot":"","sources":["../../../src/web/features/viewport.ts"],"names":[],"mappings":"AACA,OAAO,KAAK,EAAE,UAAU,EAAE,MAAM,eAAe,CAAA;AAC/C,OAAO,EACL,KAAK,kBAAkB,EACvB,KAAK,mBAAmB,EAEzB,MAAM,gBAAgB,CAAA;AAEvB,wBAAgB,aAAa,CAC3B,OAAO,EAAE,UAAU,EACnB,MAAM,EAAE,WAAW,GAAG,SAAS,WAAW,EAAE,EAC5C,OAAO,GAAE,kBAAuB,GAC/B,mBAAmB,CAwBrB"}

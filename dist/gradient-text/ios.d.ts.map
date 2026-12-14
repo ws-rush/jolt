@@ -1,0 +1,1 @@
+{"version":3,"file":"ios.d.ts","sourceRoot":"","sources":["../../src/gradient-text/ios.ts"],"names":[],"mappings":"AAAA,OAAO,EAAS,KAAK,KAAK,EAAE,MAAM,oBAAoB,CAAA;AACtD,OAAO,KAAK,EAAE,SAAS,EAAE,WAAW,EAAE,MAAM,aAAa,CAAA;AAGzD,wBAAgB,eAAe,CAAC,IAAI,EAAE,KAAK,EAAE,KAAK,EAAE,SAAS,GAAG,WAAW,CAmK1E"}

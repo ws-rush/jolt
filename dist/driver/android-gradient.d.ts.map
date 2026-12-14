@@ -1,0 +1,1 @@
+{"version":3,"file":"android-gradient.d.ts","sourceRoot":"","sources":["../../src/driver/android-gradient.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,KAAK,IAAI,EAAE,MAAM,oBAAoB,CAAA;AAE9C,OAAO,KAAK,EAAiB,eAAe,EAAE,YAAY,EAAE,MAAM,gBAAgB,CAAA;AAalF,qGAAqG;AACrG,wBAAgB,eAAe,CAC7B,IAAI,EAAE,IAAI,EACV,IAAI,EAAE,YAAY,GACjB,eAAe,GAAG,SAAS,CAiG7B"}

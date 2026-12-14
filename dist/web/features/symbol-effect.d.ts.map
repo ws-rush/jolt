@@ -1,0 +1,1 @@
+{"version":3,"file":"symbol-effect.d.ts","sourceRoot":"","sources":["../../../src/web/features/symbol-effect.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,UAAU,EAAE,MAAM,eAAe,CAAA;AAC/C,OAAO,EACL,KAAK,mBAAmB,EACxB,KAAK,sBAAsB,EAE5B,MAAM,qBAAqB,CAAA;AAG5B,wBAAgB,YAAY,CAC1B,OAAO,EAAE,UAAU,EACnB,MAAM,EAAE,WAAW,EACnB,MAAM,EAAE,mBAAmB,EAC3B,OAAO,GAAE,sBAA2B,iDAIrC"}

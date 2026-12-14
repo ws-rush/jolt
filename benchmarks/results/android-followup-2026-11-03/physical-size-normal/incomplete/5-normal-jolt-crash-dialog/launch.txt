@@ -1,7 +1,0 @@
-Starting: Intent { cmp=dev.jolt.comparison.jolt/com.tns.NativeScriptActivity }
-Status: ok
-Activity: dev.jolt.comparison.jolt/com.tns.NativeScriptActivity
-ThisTime: 1485
-TotalTime: 1485
-WaitTime: 1519
-Complete

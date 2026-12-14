@@ -1,0 +1,1 @@
+{"version":3,"file":"render-activity.d.ts","sourceRoot":"","sources":["../../../src/web/features/render-activity.ts"],"names":[],"mappings":"AAAA,OAAO,EACL,KAAK,qBAAqB,EAC1B,KAAK,cAAc,EAEpB,MAAM,+BAA+B,CAAA;AACtC,OAAO,KAAK,EAAE,UAAU,EAAE,MAAM,eAAe,CAAA;AAG/C,wBAAgB,cAAc,CAC5B,OAAO,EAAE,UAAU,EACnB,OAAO,EAAE,qBAAqB,GAC7B,cAAc,CAiBhB"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"scroll-value.d.ts","sourceRoot":"","sources":["../../../src/web/functions/scroll-value.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,SAAS,EAAE,MAAM,eAAe,CAAA;AAE9C,OAAO,KAAK,EAAE,eAAe,EAAE,qBAAqB,EAAE,cAAc,EAAE,MAAM,cAAc,CAAA;AAG1F,wBAAgB,WAAW,CACzB,MAAM,EAAE,SAAS,EACjB,MAAM,CAAC,EAAE,eAAe,EACxB,OAAO,CAAC,EAAE,qBAAqB,GAC9B,cAAc,CAAA"}

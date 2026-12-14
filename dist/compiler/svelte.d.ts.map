@@ -1,0 +1,1 @@
+{"version":3,"file":"svelte.d.ts","sourceRoot":"","sources":["../../src/compiler/svelte.ts"],"names":[],"mappings":"AACA,OAAO,EAEL,KAAK,sBAAsB,EAC3B,KAAK,qBAAqB,EAC3B,MAAM,iBAAiB,CAAA;AAgDxB;;;;GAIG;AACH,wBAAsB,mBAAmB,CACvC,MAAM,EAAE,MAAM,EACd,QAAQ,EAAE,MAAM,EAChB,OAAO,GAAE,sBAA2B,GACnC,OAAO,CAAC,qBAAqB,GAAG,SAAS,CAAC,CAmE5C"}

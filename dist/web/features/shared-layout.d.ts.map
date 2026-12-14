@@ -1,0 +1,1 @@
+{"version":3,"file":"shared-layout.d.ts","sourceRoot":"","sources":["../../../src/web/features/shared-layout.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,KAAK,UAAU,EAAS,MAAM,eAAe,CAAA;AACtD,OAAO,EACL,KAAK,sBAAsB,EAC3B,KAAK,eAAe,EAErB,MAAM,qBAAqB,CAAA;AAG5B,wBAAgB,YAAY,CAC1B,OAAO,EAAE,UAAU,EACnB,SAAS,EAAE,WAAW,EACtB,OAAO,GAAE,sBAA2B,GACnC,eAAe,CAmCjB"}

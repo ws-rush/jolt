@@ -1,0 +1,1 @@
+{"version":3,"file":"shared-navigation.d.ts","sourceRoot":"","sources":["../../../src/web/features/shared-navigation.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,UAAU,EAAE,MAAM,eAAe,CAAA;AAC/C,OAAO,EACL,KAAK,0BAA0B,EAEhC,MAAM,yBAAyB,CAAA;AAIhC,wBAAgB,gBAAgB,CAC9B,OAAO,EAAE,UAAU,EACnB,SAAS,EAAE,WAAW,EACtB,OAAO,GAAE,0BAA+B,yDAOzC"}

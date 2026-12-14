@@ -1,0 +1,1 @@
+{"version":3,"file":"drawing.d.ts","sourceRoot":"","sources":["../../../src/web/features/drawing.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,KAAK,iBAAiB,IAAI,cAAc,EAAiB,MAAM,eAAe,CAAA;AACvF,OAAO,KAAK,EAAE,UAAU,EAAE,MAAM,eAAe,CAAA;AAG/C,wBAAgB,SAAS,CACvB,OAAO,EAAE,UAAU,EACnB,MAAM,EAAE,WAAW,EACnB,OAAO,EAAE,cAAc,kCAIxB"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"physics.d.ts","sourceRoot":"","sources":["../../../src/web/features/physics.ts"],"names":[],"mappings":"AAEA,OAAO,EACL,KAAK,aAAa,EAClB,KAAK,iBAAiB,EAEvB,MAAM,eAAe,CAAA;AACtB,OAAO,KAAK,EAAE,UAAU,EAAE,MAAM,eAAe,CAAA;AAG/C,wBAAgB,YAAY,CAC1B,OAAO,EAAE,UAAU,EACnB,SAAS,EAAE,WAAW,EACtB,MAAM,EAAE,SAAS,aAAa,EAAE,EAChC,OAAO,GAAE,iBAAsB,2CAQhC"}

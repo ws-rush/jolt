@@ -1,0 +1,1 @@
+{"version":3,"file":"gestures.d.ts","sourceRoot":"","sources":["../../../src/web/features/gestures.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,KAAK,kBAAkB,EAAkB,MAAM,gBAAgB,CAAA;AACxE,OAAO,KAAK,EAAE,UAAU,EAAE,MAAM,eAAe,CAAA;AAI/C,wBAAgB,QAAQ,CACtB,OAAO,EAAE,UAAU,EACnB,MAAM,EAAE,WAAW,EACnB,OAAO,GAAE,kBAAuB,wCAejC"}

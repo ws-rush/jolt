@@ -1,0 +1,1 @@
+{"version":3,"file":"decay.d.ts","sourceRoot":"","sources":["../../../src/web/features/decay.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,KAAK,gBAAgB,EAAE,KAAK,eAAe,EAAc,MAAM,aAAa,CAAA;AACrF,OAAO,KAAK,EAAE,UAAU,EAAE,MAAM,eAAe,CAAA;AAE/C,wBAAgB,KAAK,CACnB,OAAO,EAAE,UAAU,EACnB,MAAM,EAAE,WAAW,GAAG,SAAS,WAAW,EAAE,EAC5C,QAAQ,EAAE,gBAAgB,EAC1B,OAAO,CAAC,EAAE,eAAe;;EAY1B"}

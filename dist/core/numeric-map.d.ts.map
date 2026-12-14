@@ -1,0 +1,1 @@
+{"version":3,"file":"numeric-map.d.ts","sourceRoot":"","sources":["../../src/core/numeric-map.ts"],"names":[],"mappings":"AAAA,MAAM,WAAW,iBAAiB;IAChC,KAAK,CAAC,EAAE,OAAO,CAAA;CAChB;AAED,oFAAoF;AACpF,wBAAgB,UAAU,CACxB,KAAK,EAAE,SAAS,MAAM,EAAE,EACxB,MAAM,EAAE,SAAS,MAAM,EAAE,EACzB,OAAO,GAAE,iBAAsB;oBAoCR,MAAM;;;;WAYA,SAAS,MAAM,EAAE;YAAe,SAAS,MAAM,EAAE;;EAC/E"}

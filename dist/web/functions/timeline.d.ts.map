@@ -1,0 +1,1 @@
+{"version":3,"file":"timeline.d.ts","sourceRoot":"","sources":["../../../src/web/functions/timeline.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,SAAS,EAAE,MAAM,eAAe,CAAA;AAE9C,OAAO,KAAK,EAAE,eAAe,EAAE,MAAM,gBAAgB,CAAA;AAErD,kGAAkG;AAClG,wBAAgB,QAAQ,CACtB,MAAM,EAAE,SAAS,EACjB,KAAK,EAAE,SAAS,eAAe,EAAE,GAChC,OAAO,wBAAwB,EAAE,iBAAiB,CAEpD"}

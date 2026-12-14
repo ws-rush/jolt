@@ -1,1 +1,0 @@
-OTHER_LDFLAGS = $(inherited) -framework MapKit -framework CoreLocation -framework SceneKit

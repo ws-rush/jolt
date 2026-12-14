@@ -1,0 +1,1 @@
+{"version":3,"file":"drawing.js","sourceRoot":"","sources":["../../../src/web/features/drawing.ts"],"names":[],"mappings":"AAAA,OAAO,EAA4C,aAAa,EAAE,MAAM,eAAe,CAAA;AAEvF,OAAO,EAAE,UAAU,EAAE,MAAM,YAAY,CAAA;AAEvC,MAAM,UAAU,SAAS,CACvB,OAAmB,EACnB,MAAmB,EACnB,OAAuB;IAEvB,OAAO,CAAC,MAAM,EAAE,CAAA;IAChB,OAAO,aAAa,CAAC,MAAM,EAAE,OAAO,EAAE,UAAU,CAAC,OAAO,CAAC,CAAC,CAAA;AAC5D,CAAC"}

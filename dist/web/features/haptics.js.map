@@ -1,0 +1,1 @@
+{"version":3,"file":"haptics.js","sourceRoot":"","sources":["../../../src/web/features/haptics.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,aAAa,EAAE,MAAM,eAAe,CAAA;AAE7C,OAAO,EAAE,UAAU,EAAE,MAAM,YAAY,CAAA;AAEvC,MAAM,UAAU,MAAM,CAAC,OAAmB,EAAE,KAAkB;IAC5D,OAAO,CAAC,MAAM,EAAE,CAAA;IAChB,OAAO,aAAa,CAAC,KAAK,EAAE,UAAU,CAAC,OAAO,CAAC,CAAC,CAAA;AAClD,CAAC"}

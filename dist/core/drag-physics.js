@@ -1,0 +1,65 @@
+import { solveDecay } from './decay.js';
+import { solveSpring, springPhysics } from './spring.js';
+/**
+ * Milliseconds without a move after which a predicted drag shows the real contact again:
+ * a finger or pointer that stops sends no more moves to correct the prediction.
+ */
+export const PREDICTION_TIMEOUT = 40;
+export const clampDrag = (value, [min, max]) => Math.max(min, Math.min(max, value));
+export function dragDestination(from, curve) {
+    const projected = solveDecay(from, curve.velocity, curve.friction, 0.25).to;
+    if (curve.snap)
+        return curve.snap.reduce((best, point) => Math.abs(point - projected) < Math.abs(best - projected) ? point : best);
+    return clampDrag(projected, curve.bounds);
+}
+/** One precomputed motion. Native keyframes play both the coast and edge recovery. */
+export function solveDragRelease(from, curve) {
+    const to = dragDestination(from, curve);
+    const coast = solveDecay(from, curve.velocity, curve.friction, 0.25);
+    const edge = clampDrag(from, curve.bounds);
+    const springTo = (start, target, velocity) => {
+        const motion = solveSpring(springPhysics({ duration: 500, bounce: 0 }), start, target, velocity, 0.25);
+        const position = (time) => {
+            const value = time >= motion.duration ? target : motion.position(time);
+            return curve.rubberband ? value : clampDrag(value, curve.bounds);
+        };
+        return {
+            ...motion,
+            position,
+            velocity: (time) => {
+                const raw = motion.position(time);
+                return time >= motion.duration ||
+                    (!curve.rubberband && raw !== clampDrag(raw, curve.bounds))
+                    ? 0
+                    : motion.velocity(time);
+            },
+        };
+    };
+    if (curve.snap || from !== edge)
+        return {
+            ...springTo(from, curve.snap ? to : edge, curve.velocity),
+            to: curve.snap ? to : edge,
+        };
+    if (to === coast.to)
+        return coast;
+    // Reach the boundary with the decay's actual velocity, then absorb that velocity.
+    const rate = -Math.log(curve.friction);
+    const collision = Math.max(0, -Math.log1p((-(to - from) * rate * 1000) / curve.velocity) / rate);
+    const recovery = springTo(to, to, coast.velocity(collision));
+    const duration = collision + (curve.rubberband ? recovery.duration : 0);
+    return {
+        to,
+        duration,
+        position: (time) => time >= duration
+            ? to
+            : time < collision
+                ? coast.position(time)
+                : recovery.position(time - collision),
+        velocity: (time) => time >= duration
+            ? 0
+            : time < collision
+                ? coast.velocity(time)
+                : recovery.velocity(time - collision),
+    };
+}
+//# sourceMappingURL=drag-physics.js.map

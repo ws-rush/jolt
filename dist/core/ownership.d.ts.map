@@ -1,0 +1,1 @@
+{"version":3,"file":"ownership.d.ts","sourceRoot":"","sources":["../../src/core/ownership.ts"],"names":[],"mappings":"AAAA,8FAA8F;AAC9F,wBAAgB,eAAe,CAAC,MAAM,SAAS,MAAM,EAAE,QAAQ,SAAS,MAAM;gBAG9D,MAAM,YAAY,QAAQ;kBAGxB,MAAM,YAAY,QAAQ;uBAOrB,MAAM,eAAe,SAAS,QAAQ,EAAE;EAM9D"}

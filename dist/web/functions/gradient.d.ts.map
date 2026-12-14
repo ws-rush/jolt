@@ -1,0 +1,1 @@
+{"version":3,"file":"gradient.d.ts","sourceRoot":"","sources":["../../../src/web/functions/gradient.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,SAAS,EAAE,MAAM,eAAe,CAAA;AAG9C,OAAO,KAAK,EAAE,kBAAkB,EAAE,WAAW,EAAE,MAAM,gBAAgB,CAAA;AAErE,wBAAgB,QAAQ,CACtB,MAAM,EAAE,SAAS,EACjB,MAAM,EAAE,WAAW,EACnB,OAAO,EAAE,kBAAkB,GAC1B,WAAW,CAAA"}

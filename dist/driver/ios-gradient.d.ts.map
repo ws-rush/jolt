@@ -1,0 +1,1 @@
+{"version":3,"file":"ios-gradient.d.ts","sourceRoot":"","sources":["../../src/driver/ios-gradient.ts"],"names":[],"mappings":"AAAA,OAAO,EAAS,KAAK,IAAI,EAAE,MAAM,oBAAoB,CAAA;AACrD,OAAO,EAGL,KAAK,eAAe,EACpB,KAAK,YAAY,EAClB,MAAM,gBAAgB,CAAA;AAIvB,mGAAmG;AACnG,wBAAgB,WAAW,CAAC,IAAI,EAAE,IAAI,EAAE,IAAI,EAAE,YAAY,GAAG,eAAe,CA4H3E"}
